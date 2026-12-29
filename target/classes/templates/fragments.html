@@ -1,0 +1,6 @@
+<!DOCTYPE html><html xmlns:th="http://www.thymeleaf.org"><body>
+<header th:fragment="nav" class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">Т</span><span>Точка <b>развития</b></span></a>
+  <nav><a href="/">Главная</a><a href="/dashboard">Кабинет</a><form th:action="@{/logout}" method="post" class="inline"><button class="link-button" type="submit">Выйти</button></form></nav>
+</header>
+</body></html>
