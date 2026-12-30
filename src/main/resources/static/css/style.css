@@ -108,3 +108,64 @@ html[data-theme="night"] .background-control select{background:#121b2b;border-co
 .subject-background[data-background="geography"] .symbol-fifteen:before{content:"↗"}
 .subject-background[data-background="geography"] .symbol-sixteen:before{content:"◉"}
 @media(max-width:700px){.subject-background{height:500px}}
+
+
+/* Зелёная тема оформления */
+html[data-theme="green"]{
+  color-scheme:dark;
+  --ink:#e7f6ed;--muted:#9dbbab;--purple:#54c58a;--purple2:#83e0aa;
+  --line:#254b3a;--bg:#0c1b16;--white:#14291f;
+  --page-glow:radial-gradient(circle at 8% 12%,rgba(39,174,96,.20),transparent 31%),radial-gradient(circle at 92% 72%,rgba(31,128,91,.16),transparent 30%);
+}
+html[data-theme="green"] body{background-color:var(--bg);background-image:var(--page-glow);color:var(--ink)}
+html[data-theme="green"] .topbar,html[data-theme="green"] .footer,html[data-theme="green"] .feature-card,html[data-theme="green"] .tool-card,html[data-theme="green"] .tool-form,html[data-theme="green"] .result-panel,html[data-theme="green"] .history-list,html[data-theme="green"] .auth-card,html[data-theme="green"] .dashboard-preview{background:#14291f;border-color:var(--line);color:var(--ink)}
+html[data-theme="green"] .topbar{background:rgba(15,35,26,.94)}
+html[data-theme="green"] nav,html[data-theme="green"] .link-button{color:#c5e5d1}
+html[data-theme="green"] .dash-welcome{background:linear-gradient(112deg,#173c2b,#1b4935 58%,#15372d);border-color:#286347}
+html[data-theme="green"] .preview-card,html[data-theme="green"] .preview-prompt{background:#1a3528;border-color:#2b5940;color:#c9e8d4}
+html[data-theme="green"] .auth-card input,html[data-theme="green"] .tool-form input,html[data-theme="green"] .tool-form textarea,html[data-theme="green"] .tool-form select,html[data-theme="green"] .theme-control select,html[data-theme="green"] .background-control select{background:#0e2118;border-color:#315b43;color:#e7f6ed}
+html[data-theme="green"] .history-item{border-color:#254b3a}
+html[data-theme="green"] .result-content pre{color:#d8f1e1}
+html[data-theme="green"] .button{background:linear-gradient(110deg,#23965b,#38b878);box-shadow:0 8px 18px #1e9d5c33}
+html[data-theme="green"] .button.outline{background:#1b3528;border-color:#397c55;color:#9be6b6}
+html[data-theme="green"] .eyebrow{background:#193c2a;border-color:#2a6544;color:#9be6b6}
+html[data-theme="green"] .auth-page{background:radial-gradient(circle at 12% 15%,rgba(36,160,94,.22),transparent 35%),radial-gradient(circle at 88% 82%,rgba(38,128,91,.17),transparent 32%),#0c1b16}
+html[data-theme="green"] .auth-card label,html[data-theme="green"] .tool-form label{color:#c5e5d1}
+html[data-theme="green"] .auth-bottom{color:#9dbbab}
+html[data-theme="green"] .auth-bottom a,html[data-theme="green"] .tool-go{color:#83e0aa}
+html[data-theme="green"] .feature-card.special{background:linear-gradient(135deg,#17613d,#237a55)}
+html[data-theme="green"] .orb-one{background:linear-gradient(140deg,#1c5639,#254a3b)}
+html[data-theme="green"] .orb-two{background:#1b5940}
+html[data-theme="green"] .dash-welcome .gradient{background:linear-gradient(100deg,#77e5a5,#b0f2c5);-webkit-background-clip:text;background-clip:text}
+
+/* Более выразительные тематические слои кабинета */
+.subject-background{height:690px;opacity:.58;isolation:isolate}
+.subject-background:before,.subject-background:after{content:"";position:absolute;inset:0;pointer-events:none}
+.subject-background:before{opacity:.42;background-image:radial-gradient(circle,rgba(139,177,205,.5) 1px,transparent 1.7px);background-size:31px 31px;mask-image:linear-gradient(to bottom,#000,transparent 88%)}
+.subject-background:after{inset:28px 3% 70px;border:1px solid rgba(135,166,195,.10);border-radius:28px;opacity:.65}
+.subject-background .shape{box-shadow:0 0 35px rgba(100,170,210,.08)}
+.subject-background .subject-symbol{opacity:.62;font-weight:800;filter:drop-shadow(0 5px 12px rgba(60,120,160,.15))}
+.subject-background[data-background="geometry"]:before{background-image:linear-gradient(rgba(105,174,218,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(105,174,218,.13) 1px,transparent 1px),radial-gradient(circle,rgba(105,174,218,.55) 1px,transparent 1.8px);background-size:42px 42px,42px 42px,21px 21px}
+.subject-background[data-background="geometry"] .shape-one{width:205px;height:205px;right:9%;top:75px;clip-path:polygon(50% 0,100% 100%,0 100%);border:2px solid #78b9e0aa}
+.subject-background[data-background="geometry"] .shape-two{width:145px;height:145px;right:30%;top:300px;border:2px solid #78b9e088;border-radius:50%;box-shadow:inset 0 0 0 18px transparent,inset 0 0 0 19px #78b9e044}
+.subject-background[data-background="geometry"] .shape-three{width:155px;height:155px;left:8%;top:340px;border:2px solid #78b9e088;transform:rotate(45deg);border-radius:4px}
+.subject-background[data-background="geometry"] .symbol-one:before{content:"△"}.subject-background[data-background="geometry"] .symbol-two:before{content:"∠"}.subject-background[data-background="geometry"] .symbol-three:before{content:"□"}.subject-background[data-background="geometry"] .symbol-four:before{content:"⌬"}.subject-background[data-background="geometry"] .symbol-five:before{content:"○"}.subject-background[data-background="geometry"] .symbol-six:before{content:"◇"}.subject-background[data-background="geometry"] .symbol-seven:before{content:"π"}.subject-background[data-background="geometry"] .symbol-eight:before{content:"∥"}
+.subject-background[data-background="math"]:before{background-image:linear-gradient(rgba(110,174,220,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(110,174,220,.14) 1px,transparent 1px);background-size:34px 34px}
+.subject-background[data-background="math"]:after{border-radius:50%;border:1px dashed rgba(119,190,225,.22);box-shadow:0 0 0 35px rgba(119,190,225,.025),0 0 0 70px rgba(119,190,225,.025)}
+.subject-background[data-background="math"] .shape{border-width:2px;border-style:dashed;border-radius:50%;box-shadow:inset 0 0 28px rgba(110,174,220,.06)}
+.subject-background[data-background="math"] .shape-one{width:230px;height:230px;right:10%;top:75px}.subject-background[data-background="math"] .shape-two{width:135px;height:135px;right:36%;top:320px}.subject-background[data-background="math"] .shape-three{width:170px;height:170px;left:8%;top:330px}
+.subject-background[data-background="math"] .symbol-five:before{content:"x²"}.subject-background[data-background="math"] .symbol-six:before{content:"√"}.subject-background[data-background="math"] .symbol-seven:before{content:"∑"}.subject-background[data-background="math"] .symbol-eight:before{content:"∞"}.subject-background[data-background="math"] .symbol-nine:before{content:"f(x)"}.subject-background[data-background="math"] .symbol-ten:before{content:"÷"}
+.subject-background[data-background="russian"]:before{background-image:repeating-linear-gradient(0deg,transparent 0 37px,rgba(190,151,211,.17) 38px,transparent 39px),radial-gradient(circle,rgba(190,151,211,.45) 1px,transparent 1.6px);background-size:100% 39px,29px 29px}
+.subject-background[data-background="russian"]:after{inset:45px 8% 95px;border:1px solid rgba(203,166,220,.20);border-radius:18px;transform:rotate(-2deg)}
+.subject-background[data-background="russian"] .shape{border-radius:48% 52% 45% 55%;border-style:dotted;border-width:2px}
+.subject-background[data-background="russian"] .symbol-five:before{content:"Ё"}.subject-background[data-background="russian"] .symbol-six:before{content:"Ж"}.subject-background[data-background="russian"] .symbol-seven:before{content:"« »"}.subject-background[data-background="russian"] .symbol-eight:before{content:"¶"}.subject-background[data-background="russian"] .symbol-nine:before{content:"А"}.subject-background[data-background="russian"] .symbol-ten:before{content:"Я"}
+.subject-background[data-background="geography"]:before{background-image:linear-gradient(rgba(91,190,164,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(91,190,164,.10) 1px,transparent 1px),radial-gradient(ellipse at 30% 40%,rgba(91,190,164,.10),transparent 55%);background-size:46px 46px,46px 46px,100% 100%}
+.subject-background[data-background="geography"]:after{inset:65px 10% 100px;border:2px dashed rgba(91,190,164,.18);border-radius:48% 52% 58% 42%;transform:rotate(-13deg);box-shadow:0 0 0 22px rgba(91,190,164,.025),0 0 0 44px rgba(91,190,164,.02)}
+.subject-background[data-background="geography"] .shape-one{width:265px;height:265px;right:12%;top:55px;border:2px dashed rgba(91,190,164,.68);box-shadow:inset 0 0 0 22px rgba(91,190,164,.035),inset 0 0 0 23px rgba(91,190,164,.24)}
+.subject-background[data-background="geography"] .shape-two{width:175px;height:175px;right:40%;top:315px;border:2px solid rgba(91,190,164,.48);border-radius:50%}
+.subject-background[data-background="geography"] .shape-three{width:145px;height:145px;left:7%;top:350px;border:2px dashed rgba(91,190,164,.58);border-radius:50%}
+.subject-background[data-background="geography"] .symbol-five:before{content:"N"}.subject-background[data-background="geography"] .symbol-six:before{content:"S"}.subject-background[data-background="geography"] .symbol-seven:before{content:"E"}.subject-background[data-background="geography"] .symbol-eight:before{content:"W"}.subject-background[data-background="geography"] .symbol-nine:before{content:"⌖"}.subject-background[data-background="geography"] .symbol-ten:before{content:"↗"}
+html[data-theme="green"] .subject-background:before{background-color:transparent}
+html[data-theme="green"] .subject-background .subject-symbol{color:#78dda0;text-shadow:0 0 20px #55d98b55}
+html[data-theme="green"] .subject-background .shape{border-color:#64d99a88;box-shadow:0 0 35px #38b87818}
+@media(max-width:700px){.subject-background{height:540px;opacity:.43}.subject-background:after{inset:18px 2% 65px}.subject-background .shape-one{right:4%}.subject-background .shape-two{right:24%}}
